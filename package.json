@@ -33,7 +33,7 @@
 	"publishConfig": {
 		"provenance": true
 	},
-	"packageManager": "pnpm@12.25.1",
+	"packageManager": "pnpm@12.26.0",
 	"scripts": {
 		"build": "zshy",
 		"deploy": "semantic-release",

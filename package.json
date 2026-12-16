@@ -53,7 +53,7 @@
 	],
 	"devDependencies": {
 		"@jonahsnider/prettier-config": "^2.0.2",
-		"@semantic-release/exec": "^7.1.0",
+		"@semantic-release/exec": "^8.0.0",
 		"@types/node": "^26.0.0",
 		"eslint-plugin-prettier": "^5.5.6",
 		"prettier": "^3.9.9",

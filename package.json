@@ -17,6 +17,7 @@
 			"default": "./dist/space.js"
 		}
 	},
+	"main": "./dist/index.js",
 	"module": "./dist/index.js",
 	"types": "./dist/index.d.ts",
 	"sideEffects": false,
@@ -58,16 +59,15 @@
 		"eslint-plugin-prettier": "^5.5.6",
 		"prettier": "^3.9.9",
 		"semantic-release": "^26.0.0",
-		"typescript": "^6.0.3",
+		"typescript": "^7.1.2",
 		"xo": "^5.0.1",
-		"zshy": "^0.8.0"
+		"zshy": "^0.9.0"
 	},
 	"peerDependencies": {
 		"prettier": "^3.0.0"
 	},
 	"prettier": "@jonahsnider/prettier-config",
 	"zshy": {
-		"cjs": false,
 		"exports": {
 			".": "./src/index.ts",
 			"./space": "./src/space.ts"
